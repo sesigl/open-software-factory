@@ -6,8 +6,9 @@
 name: weekly paid
 
 on:
-  schedule:
-    - cron: "17 5 * * 1" # Monday
+  # Paused with the project, to stop its costs. To resume, uncomment the schedule.
+  # schedule:
+  #   - cron: "17 5 * * 1" # Monday
   workflow_dispatch:
 
 permissions:

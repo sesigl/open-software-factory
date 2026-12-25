@@ -4,8 +4,9 @@
 name: ledger dashboard
 
 on:
-  schedule:
-    - cron: "41 4 * * *"
+  # Paused with the project, to stop its costs. To resume, uncomment the schedule.
+  # schedule:
+  #   - cron: "41 4 * * *"
   push:
     branches: [main]
     paths: [runs/**]

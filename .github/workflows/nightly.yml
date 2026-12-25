@@ -6,9 +6,10 @@
 name: nightly
 
 on:
-  schedule:
-    - cron: "17 3 * * 1-6"
-    - cron: "17 3 * * 0"
+  # Paused with the project, to stop its costs. To resume, uncomment the schedule.
+  # schedule:
+  #   - cron: "17 3 * * 1-6"
+  #   - cron: "17 3 * * 0"
   workflow_dispatch:
     inputs:
       fresh:
