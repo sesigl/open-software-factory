@@ -460,7 +460,7 @@ to the base of the pull request. Without it, a check that needs it prints "skipp
   (`osf mutation-plan --all`, or the `osf.mutationAllLinesPerShard` lines a `package.json` sets), and replays the
   report of a shard whose turbo hash did not change. Sunday's run mutates every shard again, and a run with a failed
   shard retries it once in a new run (ADR 0084). It runs `osf check MUTATION --total` and keeps one open ticket while a
-  unit is below its total limit.
+  unit is below its total limit. Its schedule is paused with the project; start it by hand.
 - **Not part of `make verify`,** because it takes minutes.
 - **Fix:** `skills/fix-mutation-and-duplication`.
 
@@ -548,5 +548,5 @@ to the base of the pull request. Without it, a check that needs it prints "skipp
 ### SMOKE-PAID
 
 - **How:** `make smoke-paid` runs `e2e/paid/`: a real-model run of opencode, and of claude-code on a developer's
-  subscription, completes a small task. opencode runs weekly in `weekly-paid.yml` and before a release; never on pull
-  requests (ADR 0077). Run it only when asked: it is a paid call.
+  subscription, completes a small task. opencode runs in `weekly-paid.yml` (its schedule is paused with the project)
+  and before a release; never on pull requests (ADR 0077). Run it only when asked: it is a paid call.

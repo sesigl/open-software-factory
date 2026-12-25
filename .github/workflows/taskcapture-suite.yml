@@ -6,9 +6,10 @@
 name: taskcapture suite
 
 on:
-  schedule:
-    - cron: "23 2 * * *"
-    - cron: "47 3 * * 1" # Monday: also the paid job models
+  # Paused with the project, to stop its costs. To resume, uncomment the schedule.
+  # schedule:
+  #   - cron: "23 2 * * *"
+  #   - cron: "47 3 * * 1" # Monday: also the paid job models
   workflow_dispatch:
     inputs:
       models:
